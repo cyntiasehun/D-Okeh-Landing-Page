@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dokeh-merah: #dc2626;
+  --color-dokeh-oren: #ea580c;
+  --color-dokeh-putih: #fefefe;
+  --color-dokeh-biru: #1e293b;
+  --color-dokeh-kuning: #fefc03;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url(./font/Poppins-Regular.ttf);
+}
+
+* {
+  font-family: "Poppins";
+}
+
+html {
+  scroll-behavior: smooth;
+}

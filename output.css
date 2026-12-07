@@ -224,6 +224,27 @@
   .bottom-5 {
     bottom: calc(var(--spacing) * 5);
   }
+  .bottom-10 {
+    bottom: calc(var(--spacing) * 10);
+  }
+  .bottom-15 {
+    bottom: calc(var(--spacing) * 15);
+  }
+  .bottom-20 {
+    bottom: calc(var(--spacing) * 20);
+  }
+  .bottom-22 {
+    bottom: calc(var(--spacing) * 22);
+  }
+  .bottom-22\.5 {
+    bottom: calc(var(--spacing) * 22.5);
+  }
+  .bottom-25 {
+    bottom: calc(var(--spacing) * 25);
+  }
+  .bottom-50 {
+    bottom: calc(var(--spacing) * 50);
+  }
   .z-0 {
     z-index: 0;
   }
@@ -805,6 +826,9 @@
     }
     .lg\:justify-evenly {
       justify-content: space-evenly;
+    }
+    .lg\:gap-25 {
+      gap: calc(var(--spacing) * 25);
     }
     .lg\:gap-50 {
       gap: calc(var(--spacing) * 50);

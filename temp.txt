@@ -1,0 +1,1085 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="./output.css" rel="stylesheet" />
+  </head>
+  <body class="flex flex-col">
+    <!-- navbar -->
+
+    <nav
+      class="lg:pl-25 lg:pr-15 fixed border-b-2 border-b-dokeh-kuning h-17.5 flex flex-row justify-between w-full pl-5 pr-5 items-center shadow-sm bg-dokeh-putih z-10"
+    >
+      <img src="./img/logo.jpg" alt="logo" width="100px" class="w-25 h-fit" />
+      <section class="hidden lg:flex gap-12 font-semibold">
+        <a href="#header" class="duration-300 hover:text-dokeh-oren">Beranda</a>
+        <a href="#menu-menu" class="duration-300 hover:text-dokeh-oren">Menu</a>
+        <a href="#promo" class="duration-300 hover:text-dokeh-oren">Promo</a>
+        <a href="#tentang" class="duration-300 hover:text-dokeh-oren"
+          >Tentang</a
+        >
+        <a href="#cara-pesan" class="duration-300 hover:text-dokeh-oren"
+          >Cara Pesan</a
+        >
+        <a href="#lokasi" class="duration-300 hover:text-dokeh-oren">Lokasi</a>
+      </section>
+      <section class="flex flex-row gap-5 items-center">
+        <button
+          class="p-3 pl-5 pr-5 rounded-tl-2xl rounded-bl-2xl rounded-br-2xl scale-90 font-bold bg-dokeh-merah text-dokeh-putih cursor-pointer"
+        >
+          Pesan Sekarang
+        </button>
+        <img
+          src="./img/menu.png"
+          alt="menu"
+          class="w-9 h-fit cursor-pointer lg:hidden"
+          id="menu"
+        />
+      </section>
+      <section
+        id="menu-hamburger"
+        class="absolute top-17.5 right-0 w-full h-fit bg-dokeh-putih hidden flex flex-col pl-5 pr-5 gap-7.5 justify-center items-center pt-7.5 pb-7.5 font-semibold shadow-2xl rounded-b-2xl"
+      >
+        <a href="#header">Beranda</a>
+        <a href="#menu-menu">Menu</a>
+        <a href="#promo">Promo</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#cara-pesan">Cara Pesan</a>
+        <a href="#lokasi">Lokasi</a>
+      </section>
+    </nav>
+
+    <!-- main -->
+    <main class="flex flex-col w-full h-fit">
+      <a href=""
+        ><img
+          src="./img/keranjang.png"
+          alt="whatsapp"
+          class="fixed z-10 bottom-22.5 right-5 w-15"
+      /></a>
+      <a href=""
+        ><img
+          src="./img/whatsapp.png"
+          alt="whatsapp"
+          class="fixed z-10 bottom-5 right-5 w-15"
+      /></a>
+
+      <!-- header -->
+      <section
+        id="header"
+        class="lg:px-25 lg:flex-row lg:h-fit lg:pb-10 lg:items-center z-0 w-full h-fit flex flex-col pt-25 pl-5 pr-5 bg-linear-to-tr from-dokeh-merah to-dokeh-oren"
+      >
+        <section id="satu" class="w-full flex flex-col gap-7.5">
+          <p
+            class="text-sm h-fit w-fit p-1 px-5 rounded-tr-2xl rounded-br-lg rounded-bl-2xl bg-dokeh-kuning font-semibold"
+          >
+            Ayam Krispi & Geprek
+          </p>
+
+          <h1
+            class="lg:text-7xl text-5xl font-black bg-linear-to-r from-dokeh-putih to-dokeh-kuning bg-clip-text text-transparent"
+          >
+            Okeh Harganya,<br />Okeh Rasanya
+          </h1>
+
+          <p class="text-lg text-dokeh-putih">
+            Ayam goreng krispi dan ayam geprek dengan bumbu rempah yang gurih
+            dan renyah. Harganya ramah di kantong.
+          </p>
+          <section id="button-header" class="flex flex-row w-full gap-5">
+            <button
+              class="p-2.5 pl-5 pr-5 rounded-3xl bg-dokeh-kuning font-semibold cursor-pointer"
+            >
+              Lihat Menu
+            </button>
+            <button
+              class="border-2 p-2.5 pl-5 pr-5 rounded-3xl text-dokeh-putih font-semibold cursor-pointer hover:bg-dokeh-putih duration-300 hover:text-dokeh-merah"
+            >
+              Chat Via WhatsApp
+            </button>
+          </section>
+        </section>
+        <section id="dua" class="w-full h-95 flex items-center justify-center">
+          <img src="./img/ayam hero.png" alt="ayam" class="h-8/10 w-fit" />
+        </section>
+      </section>
+
+      <!-- rasa -->
+      <section
+        id="rasa"
+        class="w-full h-fit flex flex-col px-5 bg-dokeh-putih py-10 gap-7.5 lg:px-25 border-b-2 border-gray-300"
+      >
+        <div class="header-rasa w-full flex flex-col gap-5">
+          <p
+            class="bg-linear-to-r from-dokeh-merah to-dokeh-oren text-dokeh-putih flex w-fit py-1 px-5 font-semibold rounded-bl-2xl rounded-br-lg rounded-tr-2xl"
+          >
+            Pilih Rasa
+          </p>
+          <h1 class="lg:text-6xl text-4xl font-black text-dokeh-biru">
+            Tiga rasa,<br />semuanya Okeh
+          </h1>
+          <p class="text-lg">Dari yang original sampai yang pedas nendang.</p>
+        </div>
+
+        <!-- card -->
+        <div
+          id="menu-rasa"
+          class="w-full h-fit grid grid-row-3 gap-7.5 lg:grid-cols-3"
+        >
+          <!-- card 1 -->
+          <div
+            id="card"
+            class="flex flex-col w-full shadow-xl rounded-b-3xl rounded-t-3xl"
+          >
+            <div
+              class="bg-dokeh-kuning flex items-center justify-center h-60 rounded-t-3xl"
+            >
+              <img
+                src="./img/ayam original.png"
+                alt="original"
+                class="h-9/10"
+              />
+            </div>
+            <div
+              class="w-full p-5 gap-4 flex h-full flex-col bg-dokeh-biru rounded-b-3xl"
+            >
+              <h1 class="text-2xl font-bold text-dokeh-putih">
+                Ayam Krispi Original
+              </h1>
+              <p class="text-gray-200">
+                Bumbu rempah yang gurih, kulitnya renyah di setiap gigitan.
+              </p>
+              <div class="w-full h-full flex justify-center items-end">
+                <div
+                  class="border-2 border-dokeh-putih w-1/2 rounded-full"
+                ></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- card 2 -->
+          <div
+            id="card"
+            class="flex flex-col w-full shadow-xl rounded-b-3xl rounded-t-3xl"
+          >
+            <div
+              class="bg-dokeh-oren w-full flex items-center justify-center h-60 rounded-t-3xl"
+            >
+              <img src="./img/ayam barbekiu.png" alt="bbq" class="h-9/10" />
+            </div>
+            <div
+              class="w-full p-5 gap-4 flex flex-col bg-dokeh-biru rounded-b-3xl"
+            >
+              <h1 class="text-2xl font-bold text-dokeh-putih">
+                Ayam Krispi BBQ
+              </h1>
+              <p class="text-gray-200">
+                Manis gurih, cocok buat yang suka rasa lebih santai.
+              </p>
+              <div class="w-full h-full flex justify-center items-end">
+                <div
+                  class="border-2 border-dokeh-putih w-1/2 rounded-full"
+                ></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- card 3 -->
+          <div
+            id="card"
+            class="flex flex-col w-full shadow-xl rounded-b-3xl rounded-t-3xl"
+          >
+            <div
+              class="bg-dokeh-merah flex items-center justify-center h-60 rounded-t-3xl"
+            >
+              <img src="./img/ayam geprek.png" alt="geprek" class="h-9/10" />
+            </div>
+            <div
+              class="w-full p-5 gap-4 flex flex-col bg-dokeh-biru rounded-b-3xl"
+            >
+              <h1 class="text-2xl font-bold text-dokeh-putih">
+                Ayam Krispi Geprek
+              </h1>
+              <p class="text-gray-200">
+                Ayam krispi digeprek dengan sambal pedas buat kamu yang suka
+                tantangan.
+              </p>
+              <div class="w-full h-full flex justify-center items-end">
+                <div
+                  class="border-2 border-dokeh-putih w-1/2 rounded-full"
+                ></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- menu -->
+      <section
+        id="menu-menu"
+        class="w-full flex flex-col px-5 py-10 gap-10 bg-slate-100 lg:px-25"
+      >
+        <div id="header-menu" class="w-full flex flex-col gap-5">
+          <p
+            class="bg-linear-to-r from-dokeh-merah to-dokeh-oren text-dokeh-putih flex w-fit py-1 px-5 font-semibold rounded-bl-2xl rounded-br-lg rounded-tr-2xl"
+          >
+            Menu
+          </p>
+          <h1 class="lg:text-6xl text-4xl font-black text-dokeh-biru">
+            Menu yang Okeh
+          </h1>
+          <p class="text-lg">
+            Pilih menu favoritmu, masukkan ke keranjang, lalu kirim pesanan
+            lewat WhatsApp.
+          </p>
+        </div>
+
+        <!-- kategori -->
+        <section
+          id="kategori-menu"
+          class="w-full h-fit flex flex-row gap-3 flex-wrap"
+        >
+          <button
+            class="border px-5 py-1 rounded-full cursor-pointer hover:bg-dokeh-biru hover:text-dokeh-putih duration-300 bg-dokeh-biru text-dokeh-putih"
+            id="btn-semua"
+          >
+            Semua
+          </button>
+
+          <button
+            class="border px-5 py-1 rounded-full cursor-pointer hover:bg-dokeh-biru hover:text-dokeh-putih duration-300"
+            id="btn-satuan"
+          >
+            Satuan
+          </button>
+
+          <button
+            class="border px-5 py-1 rounded-full cursor-pointer hover:bg-dokeh-biru hover:text-dokeh-putih duration-300"
+            id="btn-paket"
+          >
+            Paket
+          </button>
+
+          <button
+            class="border px-5 py-1 rounded-full cursor-pointer hover:bg-dokeh-biru hover:text-dokeh-putih duration-300"
+            id="btn-minum"
+          >
+            Minum
+          </button>
+        </section>
+
+        <!-- menu semua -->
+        <section
+          id="menu-semua"
+          class="w-full h-fit grid grid-cols-1 gap-10 lg:grid-cols-3"
+        >
+          <!-- menu 1 -->
+          <div
+            id="card"
+            class="flex flex-col w-full shadow-xl rounded-b-3xl rounded-t-3xl"
+          >
+            <div
+              class="bg-dokeh-kuning flex items-center justify-center h-60 rounded-t-3xl"
+            >
+              <img
+                src="./img/ayam original.png"
+                alt="original"
+                class="h-9/10"
+              />
+            </div>
+            <div class="w-full p-5 gap-4 flex flex-col rounded-b-3xl">
+              <h1 class="text-2xl font-bold text-dokeh-biru">
+                Ayam Krispi Original
+              </h1>
+              <p class="text-gray-600">
+                Bumbu rempah yang gurih, kulitnya renyah di setiap gigitan.
+              </p>
+              <!-- harga -->
+              <div class="w-full flex flex-row justify-between items-center">
+                <p class="font-bold text-2xl text-dokeh-merah">Rp9.000</p>
+                <button
+                  class="px-5 py-2.5 font-bold bg-dokeh-merah text-dokeh-putih rounded-4xl cursor-pointer"
+                >
+                  + Tambah
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- menu 2 -->
+          <div
+            id="card"
+            class="flex flex-col w-full shadow-xl rounded-b-3xl rounded-t-3xl"
+          >
+            <div
+              class="bg-dokeh-kuning flex items-center justify-center h-60 rounded-t-3xl"
+            >
+              <img
+                src="./img/ayam barbekiu.png"
+                alt="original"
+                class="h-9/10"
+              />
+            </div>
+            <div class="w-full p-5 gap-4 flex flex-col rounded-b-3xl">
+              <h1 class="text-2xl font-bold text-dokeh-biru">
+                Ayam Krispi BBQ
+              </h1>
+              <p class="text-gray-600">
+                Manis gurih, cocok buat yang suka rasa lebih santai.
+              </p>
+              <!-- harga -->
+              <div class="w-full flex flex-row justify-between items-center">
+                <p class="font-bold text-2xl text-dokeh-merah">Rp12.000</p>
+                <button
+                  class="px-5 py-2.5 font-bold bg-dokeh-merah text-dokeh-putih rounded-4xl cursor-pointer"
+                >
+                  + Tambah
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- menu 3 -->
+          <div
+            id="card"
+            class="flex flex-col w-full shadow-xl rounded-b-3xl rounded-t-3xl"
+          >
+            <div
+              class="bg-dokeh-kuning flex items-center justify-center h-60 rounded-t-3xl"
+            >
+              <img src="./img/ayam geprek.png" alt="original" class="h-9/10" />
+            </div>
+            <div class="w-full p-5 gap-4 flex flex-col rounded-b-3xl">
+              <h1 class="text-2xl font-bold text-dokeh-biru">
+                Ayam Krispi Geprek
+              </h1>
+              <p class="text-gray-600">
+                Ayam krispi digeprek dengan sambal pedas buat kamu yang suka
+                tantangan.
+              </p>
+              <!-- harga -->
+              <div class="w-full flex flex-row justify-between items-center">
+                <p class="font-bold text-2xl text-dokeh-merah">Rp12.000</p>
+                <button
+                  class="px-5 py-2.5 font-bold bg-dokeh-merah text-dokeh-putih rounded-4xl cursor-pointer"
+                >
+                  + Tambah
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- menu 4 -->
+          <div
+            id="card"
+            class="flex flex-col w-full shadow-xl rounded-b-3xl rounded-t-3xl"
+          >
+            <div
+              class="bg-dokeh-kuning flex items-center justify-center h-60 rounded-t-3xl"
+            >
+              <img
+                src="./img/paket original.png"
+                alt="original"
+                class="h-9/10"
+              />
+            </div>
+            <div class="w-full p-5 gap-4 flex flex-col rounded-b-3xl">
+              <h1 class="text-2xl font-bold text-dokeh-biru">Paket Original</h1>
+              <p class="text-gray-600">Ayam krispi original + nasi putih.</p>
+              <!-- harga -->
+              <div class="w-full flex flex-row justify-between items-center">
+                <p class="font-bold text-2xl text-dokeh-merah">Rp13.000</p>
+                <button
+                  class="px-5 py-2.5 font-bold bg-dokeh-merah text-dokeh-putih rounded-4xl cursor-pointer"
+                >
+                  + Tambah
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- menu 5 -->
+          <div
+            id="card"
+            class="flex flex-col w-full shadow-xl rounded-b-3xl rounded-t-3xl"
+          >
+            <div
+              class="bg-dokeh-kuning flex items-center justify-center h-60 rounded-t-3xl"
+            >
+              <img src="./img/paket bbq.png" alt="original" class="h-9/10" />
+            </div>
+            <div class="w-full p-5 gap-4 flex flex-col rounded-b-3xl">
+              <h1 class="text-2xl font-bold text-dokeh-biru">Paket BBQ</h1>
+              <p class="text-gray-600">Ayam krispi bbq + nasi putih.</p>
+              <!-- harga -->
+              <div class="w-full flex flex-row justify-between items-center">
+                <p class="font-bold text-2xl text-dokeh-merah">Rp15.000</p>
+                <button
+                  class="px-5 py-2.5 font-bold bg-dokeh-merah text-dokeh-putih rounded-4xl cursor-pointer"
+                >
+                  + Tambah
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- menu 6 -->
+          <div
+            id="card"
+            class="flex flex-col w-full shadow-xl rounded-b-3xl rounded-t-3xl"
+          >
+            <div
+              class="bg-dokeh-kuning flex items-center justify-center h-60 rounded-t-3xl"
+            >
+              <img src="./img/paket geprek.png" alt="original" class="h-9/10" />
+            </div>
+            <div class="w-full p-5 gap-4 flex flex-col rounded-b-3xl">
+              <h1 class="text-2xl font-bold text-dokeh-biru">Paket Geprek</h1>
+              <p class="text-gray-600">Ayam krispi geprek + nasi putih.</p>
+              <!-- harga -->
+              <div class="w-full flex flex-row justify-between items-center">
+                <p class="font-bold text-2xl text-dokeh-merah">Rp15.000</p>
+                <button
+                  class="px-5 py-2.5 font-bold bg-dokeh-merah text-dokeh-putih rounded-4xl cursor-pointer"
+                >
+                  + Tambah
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- menu satuan -->
+        <section
+          id="menu-satuan"
+          class="hidden w-full h-fit grid grid-rows-1 gap-10 lg:grid-cols-3"
+        >
+          <!-- menu 1 -->
+          <div
+            id="card"
+            class="flex flex-col w-full shadow-xl rounded-b-3xl rounded-t-3xl"
+          >
+            <div
+              class="bg-dokeh-kuning flex items-center justify-center h-60 rounded-t-3xl"
+            >
+              <img
+                src="./img/ayam original.png"
+                alt="original"
+                class="h-9/10"
+              />
+            </div>
+            <div class="w-full p-5 gap-4 flex flex-col rounded-b-3xl">
+              <h1 class="text-2xl font-bold text-dokeh-biru">
+                Ayam Krispi Original
+              </h1>
+              <p class="text-gray-600">
+                Bumbu rempah yang gurih, kulitnya renyah di setiap gigitan.
+              </p>
+              <!-- harga -->
+              <div class="w-full flex flex-row justify-between items-center">
+                <p class="font-bold text-2xl text-dokeh-merah">Rp9.000</p>
+                <button
+                  class="px-5 py-2.5 font-bold bg-dokeh-merah text-dokeh-putih rounded-4xl cursor-pointer"
+                >
+                  + Tambah
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- menu 2 -->
+          <div
+            id="card"
+            class="flex flex-col w-full shadow-xl rounded-b-3xl rounded-t-3xl"
+          >
+            <div
+              class="bg-dokeh-kuning flex items-center justify-center h-60 rounded-t-3xl"
+            >
+              <img
+                src="./img/ayam barbekiu.png"
+                alt="original"
+                class="h-9/10"
+              />
+            </div>
+            <div class="w-full p-5 gap-4 flex flex-col rounded-b-3xl">
+              <h1 class="text-2xl font-bold text-dokeh-biru">
+                Ayam Krispi BBQ
+              </h1>
+              <p class="text-gray-600">
+                Manis gurih, cocok buat yang suka rasa lebih santai.
+              </p>
+              <!-- harga -->
+              <div class="w-full flex flex-row justify-between items-center">
+                <p class="font-bold text-2xl text-dokeh-merah">Rp12.000</p>
+                <button
+                  class="px-5 py-2.5 font-bold bg-dokeh-merah text-dokeh-putih rounded-4xl cursor-pointer"
+                >
+                  + Tambah
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- menu 3 -->
+          <div
+            id="card"
+            class="flex flex-col w-full shadow-xl rounded-b-3xl rounded-t-3xl"
+          >
+            <div
+              class="bg-dokeh-kuning flex items-center justify-center h-60 rounded-t-3xl"
+            >
+              <img src="./img/ayam geprek.png" alt="original" class="h-9/10" />
+            </div>
+            <div class="w-full p-5 gap-4 flex flex-col rounded-b-3xl">
+              <h1 class="text-2xl font-bold text-dokeh-biru">
+                Ayam Krispi Geprek
+              </h1>
+              <p class="text-gray-600">
+                Ayam krispi digeprek dengan sambal pedas buat kamu yang suka
+                tantangan.
+              </p>
+              <!-- harga -->
+              <div class="w-full flex flex-row justify-between items-center">
+                <p class="font-bold text-2xl text-dokeh-merah">Rp12.000</p>
+                <button
+                  class="px-5 py-2.5 font-bold bg-dokeh-merah text-dokeh-putih rounded-4xl cursor-pointer"
+                >
+                  + Tambah
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- menu paket -->
+        <section
+          id="menu-paket"
+          class="hidden w-full h-fit grid grid-rows-1 gap-10 lg:grid-cols-3"
+        >
+          <!-- menu 4 -->
+          <div
+            id="card"
+            class="flex flex-col w-full shadow-xl rounded-b-3xl rounded-t-3xl"
+          >
+            <div
+              class="bg-dokeh-kuning flex items-center justify-center h-60 rounded-t-3xl"
+            >
+              <img
+                src="./img/paket original.png"
+                alt="original"
+                class="h-9/10"
+              />
+            </div>
+            <div class="w-full p-5 gap-4 flex flex-col rounded-b-3xl">
+              <h1 class="text-2xl font-bold text-dokeh-biru">Paket Original</h1>
+              <p class="text-gray-600">Ayam krispi original + nasi putih.</p>
+              <!-- harga -->
+              <div class="w-full flex flex-row justify-between items-center">
+                <p class="font-bold text-2xl text-dokeh-merah">Rp13.000</p>
+                <button
+                  class="px-5 py-2.5 font-bold bg-dokeh-merah text-dokeh-putih rounded-4xl cursor-pointer"
+                >
+                  + Tambah
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- menu 5 -->
+          <div
+            id="card"
+            class="flex flex-col w-full shadow-xl rounded-b-3xl rounded-t-3xl"
+          >
+            <div
+              class="bg-dokeh-kuning flex items-center justify-center h-60 rounded-t-3xl"
+            >
+              <img src="./img/paket bbq.png" alt="original" class="h-9/10" />
+            </div>
+            <div class="w-full p-5 gap-4 flex flex-col rounded-b-3xl">
+              <h1 class="text-2xl font-bold text-dokeh-biru">Paket BBQ</h1>
+              <p class="text-gray-600">Ayam krispi bbq + nasi putih.</p>
+              <!-- harga -->
+              <div class="w-full flex flex-row justify-between items-center">
+                <p class="font-bold text-2xl text-dokeh-merah">Rp15.000</p>
+                <button
+                  class="px-5 py-2.5 font-bold bg-dokeh-merah text-dokeh-putih rounded-4xl cursor-pointer"
+                >
+                  + Tambah
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- menu 6 -->
+          <div
+            id="card"
+            class="flex flex-col w-full shadow-xl rounded-b-3xl rounded-t-3xl"
+          >
+            <div
+              class="bg-dokeh-kuning flex items-center justify-center h-60 rounded-t-3xl"
+            >
+              <img src="./img/paket geprek.png" alt="original" class="h-9/10" />
+            </div>
+            <div class="w-full p-5 gap-4 flex flex-col rounded-b-3xl">
+              <h1 class="text-2xl font-bold text-dokeh-biru">Paket Geprek</h1>
+              <p class="text-gray-600">Ayam krispi geprek + nasi putih.</p>
+              <!-- harga -->
+              <div class="w-full flex flex-row justify-between items-center">
+                <p class="font-bold text-2xl text-dokeh-merah">Rp15.000</p>
+                <button
+                  class="px-5 py-2.5 font-bold bg-dokeh-merah text-dokeh-putih rounded-4xl cursor-pointer"
+                >
+                  + Tambah
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <!-- promo -->
+      <section
+        id="promo"
+        class="w-full px-5 py-10 flex flex-col bg-dokeh-kuning h-fit gap-10 lg:px-25"
+      >
+        <!-- header promo -->
+        <div class="w-full flex flex-col gap-5">
+          <p
+            class="bg-linear-to-r from-dokeh-merah to-dokeh-oren text-dokeh-putih flex w-fit py-1 px-5 font-semibold rounded-bl-2xl rounded-br-lg rounded-tr-2xl"
+          >
+            Promo
+          </p>
+          <h1 class="lg:text-6xl text-4xl font-black text-dokeh-biru">
+            Paket paling hemat
+          </h1>
+          <p class="text-lg">
+            Dibanding beli ayam dan nasi satuan, paket ini lebih murah.
+          </p>
+        </div>
+
+        <!-- menu promo -->
+        <section
+          id="menu-promo"
+          class="w-full h-fit grid grid-rows-1 gap-10 lg:grid-cols-3"
+        >
+          <!-- promo 1 -->
+          <div
+            id="card"
+            class="flex flex-col w-full shadow-xl rounded-b-3xl rounded-t-3xl"
+          >
+            <div
+              class="bg-dokeh-putih flex items-center justify-center h-60 rounded-t-3xl"
+            >
+              <img
+                src="./img/paket okeh original.png"
+                alt="original"
+                class="h-7/10"
+              />
+            </div>
+            <div
+              class="w-full p-5 gap-4 flex flex-col rounded-b-3xl bg-dokeh-putih"
+            >
+              <h1 class="text-2xl font-bold text-dokeh-biru">
+                Paket Okeh Original
+              </h1>
+              <p class="text-gray-600">
+                Ayam krispi Original + nasi putih + air mineral.
+              </p>
+              <!-- harga -->
+              <div class="w-full flex flex-row items-center gap-2.5">
+                <p class="font-bold text-2xl text-dokeh-merah">Rp15.000</p>
+                <pc class="text-gray-500 line-through">Rp17.000</pc>
+              </div>
+              <button
+                class="px-5 py-2.5 font-bold bg-dokeh-merah text-dokeh-putih rounded-4xl cursor-pointer"
+              >
+                + Tambah
+              </button>
+            </div>
+          </div>
+
+          <!-- promo 2 -->
+          <div
+            id="card"
+            class="flex flex-col w-full shadow-xl rounded-b-3xl rounded-t-3xl"
+          >
+            <div
+              class="bg-dokeh-putih flex items-center justify-center h-60 rounded-t-3xl"
+            >
+              <img
+                src="./img/paket okeh bbq.png"
+                alt="original"
+                class="h-7/10"
+              />
+            </div>
+            <div
+              class="w-full p-5 gap-4 flex flex-col rounded-b-3xl bg-dokeh-putih"
+            >
+              <h1 class="text-2xl font-bold text-dokeh-biru">Paket Okeh BBQ</h1>
+              <p class="text-gray-600">
+                Ayam krispi bbq + nasi putih + air mineral.
+              </p>
+              <!-- harga -->
+              <div class="w-full flex flex-row items-center gap-2.5">
+                <p class="font-bold text-2xl text-dokeh-merah">Rp17.000</p>
+                <pc class="text-gray-500 line-through">Rp19.000</pc>
+              </div>
+              <button
+                class="px-5 py-2.5 font-bold bg-dokeh-merah text-dokeh-putih rounded-4xl cursor-pointer"
+              >
+                + Tambah
+              </button>
+            </div>
+          </div>
+
+          <!-- promo 3 -->
+          <div
+            id="card"
+            class="flex flex-col w-full shadow-xl rounded-b-3xl rounded-t-3xl"
+          >
+            <div
+              class="bg-dokeh-putih flex items-center justify-center h-60 rounded-t-3xl"
+            >
+              <img
+                src="./img/paket okeh geprek.png"
+                alt="original"
+                class="h-7/10"
+              />
+            </div>
+            <div
+              class="w-full p-5 gap-4 flex flex-col rounded-b-3xl bg-dokeh-putih"
+            >
+              <h1 class="text-2xl font-bold text-dokeh-biru">
+                Paket Okeh Geprek
+              </h1>
+              <p class="text-gray-600">
+                Ayam krispi geprek + nasi putih + air mineral.
+              </p>
+              <!-- harga -->
+              <div class="w-full flex flex-row items-center gap-2.5">
+                <p class="font-bold text-2xl text-dokeh-merah">Rp17.000</p>
+                <pc class="text-gray-500 line-through">Rp19.000</pc>
+              </div>
+              <button
+                class="px-5 py-2.5 font-bold bg-dokeh-merah text-dokeh-putih rounded-4xl cursor-pointer"
+              >
+                + Tambah
+              </button>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <!-- tentang -->
+      <div
+        class="w-full flex flex-col justify-center items-center py-10 lg:flex-row lg:items-center lg:justify-center lg:gap-50"
+      >
+        <img src="./img/dokeh.png" alt="dokeh bg" class="rounded-xl" />
+        <section id="tentang" class="w-full flex flex-col px-5 py-10 lg:w-1/3">
+          <!-- header tentang -->
+          <div class="w-full flex flex-col gap-5">
+            <p
+              class="bg-linear-to-r from-dokeh-merah to-dokeh-oren text-dokeh-putih flex w-fit py-1 px-5 font-semibold rounded-bl-2xl rounded-br-lg rounded-tr-2xl"
+            >
+              Tentang Kami
+            </p>
+            <h1 class="lg:text-6xl text-4xl font-black text-dokeh-biru">
+              Kenalan sama D'Okeh
+            </h1>
+            <p class="text-lg">
+              D'Okeh Fried Chicken & Geprek adalah usaha kuliner lokal dari Jawa
+              Barat. Kami menyajikan ayam goreng krispi dan ayam geprek dengan
+              perpaduan bumbu rempah yang gurih dan renyah.
+            </p>
+            <p class="text-lg">
+              Kami percaya makan enak tidak harus mahal. Karena itu slogan kami
+              sederhana:
+              <span class="font-bold">Okeh Harganya, Okeh Rasanya.</span>
+            </p>
+          </div>
+        </section>
+      </div>
+
+      <!-- kenapa -->
+      <section
+        id="kenapa"
+        class="w-full px-5 py-10 flex flex-col bg-dokeh-biru gap-10 lg:px-25"
+      >
+        <!-- header kenapa -->
+        <div class="w-full flex flex-col">
+          <p class="font-bold text-dokeh-putih">Kenapa D'Okeh?</p>
+          <h1 class="text-4xl font-bold text-dokeh-kuning">Okeh Semuanya!</h1>
+        </div>
+
+        <div class="w-full grid grid-rows-1 gap-10 lg:grid-cols-4">
+          <!-- alasan 1 -->
+          <div
+            class="border-2 border-dokeh-putih flex flex-col w-full h-fit rounded-3xl p-5 gap-5 lg:h-50 lg:justify-between"
+          >
+            <div class="flex flex-row w-full items-center gap-5">
+              <h1 class="text-dokeh-putih text-3xl font-bold">Harga Okeh</h1>
+            </div>
+            <p class="text-lg text-gray-300">
+              Mulai dari Rp9.000. Enak tanpa bikin dompet menjerit.
+            </p>
+          </div>
+
+          <!-- alasan 2 -->
+          <div
+            class="border-2 border-dokeh-putih flex flex-col w-full rounded-3xl p-5 gap-5 lg:h-50 lg:justify-between"
+          >
+            <div class="flex flex-row w-full items-center gap-5">
+              <h1 class="text-dokeh-putih text-3xl font-bold">Rasa Okeh</h1>
+            </div>
+            <p class="text-lg text-gray-300">
+              Perpaduan bumbu rempah yang gurih dan renyah.
+            </p>
+          </div>
+
+          <!-- alasan 3 -->
+          <div
+            class="border-2 border-dokeh-putih flex flex-col w-full rounded-3xl p-5 gap-5 lg:h-50 lg:justify-between"
+          >
+            <div class="flex flex-row w-full items-center gap-5">
+              <h1 class="text-dokeh-putih text-3xl font-bold">Pilihan Rasa</h1>
+            </div>
+            <p class="text-lg text-gray-300">
+              Crispy original, geprek sambal pedas, sampai saus BBQ.
+            </p>
+          </div>
+
+          <!-- alasan 4 -->
+          <div
+            class="border-2 border-dokeh-putih flex flex-col w-full rounded-3xl p-5 gap-5 lg:h-50 lg:justify-between"
+          >
+            <div class="flex flex-row w-full items-center gap-5">
+              <h1 class="text-dokeh-putih text-3xl font-bold">
+                Gampang Dipesan
+              </h1>
+            </div>
+            <p class="text-lg text-gray-300">
+              Pesan lewat WhatsApp atau GoFood, tinggal duduk manis.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- cara pesan -->
+      <section
+        id="cara-pesan"
+        class="w-full px-5 py-10 flex flex-col bg-dokeh-merah gap-10 lg:px-25"
+      >
+        <!-- header cara pesan -->
+        <div class="w-full flex flex-col gap-5">
+          <p
+            class="bg-linear-to-r from-dokeh-kuning to-dokeh-putih text-dokeh-biru flex w-fit py-1 px-5 font-semibold rounded-bl-2xl rounded-br-lg rounded-tr-2xl"
+          >
+            Cara Pesan
+          </p>
+          <h1 class="lg:text-6xl text-4xl font-black text-dokeh-putih">
+            Pesan itu gampang
+          </h1>
+        </div>
+
+        <div class="w-full flex flex-col gap-10 lg:flex-row">
+          <!-- cara 1 -->
+          <div
+            class="border-2 border-dokeh-kuning bg-dokeh-putih shadow-2xl flex flex-col w-full rounded-3xl p-5 gap-5"
+          >
+            <div class="flex flex-row w-full items-center gap-5">
+              <div
+                class="border-2 border-dokeh-biru text-xl bg-dokeh-kuning text-dokeh-biru font-bold w-15 h-15 flex justify-center items-center rounded-full"
+              >
+                1
+              </div>
+              <h1 class="text-dokeh-biru text-3xl font-bold">Pilih Menu</h1>
+            </div>
+            <p class="text-lg text-gray-700">
+              Buka bagian menu, lalu tambahkan pesananmu ke keranjang.
+            </p>
+          </div>
+
+          <!-- cara 2 -->
+          <div
+            class="border-2 border-dokeh-kuning bg-dokeh-putih shadow-2xl flex flex-col w-full rounded-3xl p-5 gap-5"
+          >
+            <div class="flex flex-row w-full items-center gap-5">
+              <div
+                class="border-2 text-xl border-dokeh-biru bg-dokeh-kuning text-dokeh-biru font-bold w-15 h-15 flex justify-center items-center rounded-full"
+              >
+                2
+              </div>
+              <h1 class="text-dokeh-biru text-3xl font-bold">Kirim pesanan</h1>
+            </div>
+            <p class="text-lg text-gray-700">
+              Klik kirim, pesananmu tersusun rapi di WhatsApp. Bisa juga lewat
+              GoFood.
+            </p>
+          </div>
+
+          <!-- cara 3 -->
+          <div
+            class="border-2 border-dokeh-kuning bg-dokeh-putih shadow-2xl flex flex-col w-full rounded-3xl p-5 gap-5"
+          >
+            <div class="flex flex-row w-full items-center gap-5">
+              <div
+                class="border-2 text-xl border-dokeh-biru bg-dokeh-kuning text-dokeh-biru font-bold w-15 h-15 flex justify-center items-center rounded-full"
+              >
+                3
+              </div>
+              <h1 class="text-dokeh-biru text-3xl font-bold">Nikmati</h1>
+            </div>
+            <p class="text-lg text-gray-700">
+              Ayam krispi siap disantap selagi hangat.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- lokasi -->
+      <section
+        id="lokasi"
+        class="w-full flex flex-col px-5 py-10 gap-10 lg:px-25"
+      >
+        <!-- header lokasi -->
+        <div id="header-lokasi" class="w-full flex flex-col gap-5">
+          <p
+            class="bg-linear-to-r from-dokeh-merah to-dokeh-oren text-dokeh-putih flex w-fit py-1 px-5 font-semibold rounded-bl-2xl rounded-br-lg rounded-tr-2xl"
+          >
+            Lokasi
+          </p>
+          <h1 class="lg:text-6xl text-4xl font-black text-dokeh-biru">
+            Mampir ke D'Okeh
+          </h1>
+        </div>
+
+        <div class="flex flex-col w-full lg:flex-row gap-10 lg:gap-25">
+          <!-- ieu we lah -->
+          <div
+            class="border-2 border-dokeh-merah w-full h-fit rounded-3xl flex flex-col p-6 shadow-xl gap-5 lg:h-75 lg:justify-evenly"
+          >
+            <!-- serlok bos Q -->
+            <div class="flex flex-row w-full gap-3">
+              <img src="./img/location.png" alt="lokasi" class="w-7.5 h-fit" />
+              <div class="flex flex-col w-fit gap-2.5">
+                <h1 class="text-2xl font-bold">Alamat</h1>
+                <p class="text-lg text-gray-700">
+                  Jl. Cikutra No.252, Neglasari, Kec. Cibeunying Kaler, Kota
+                  Bandung, Jawa Barat 40124
+                </p>
+              </div>
+            </div>
+
+            <!-- jam buka bos Q -->
+            <div class="flex flex-row w-full gap-3">
+              <img src="./img/clock.png" alt="lokasi" class="w-7.5 h-fit" />
+              <div class="flex flex-col w-fit gap-2.5">
+                <h1 class="text-2xl font-bold">Jam Buka</h1>
+                <p class="text-lg text-gray-700">
+                  Setiap hari, 10.00 sampai 21.00 WIB
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- maps -->
+          <section
+            id="maps"
+            class="border w-full h-75 rounded-2xl overflow-hidden shadow-xl"
+          >
+            <iframe
+              src="https://www.google.com/maps?q=Jl.+Cikutra+No.252,+Neglasari,+Kec.+Cibeunying+Kaler,+Kota+Bandung,+Jawa+Barat+40124&output=embed"
+              class="w-full h-full border-0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </section>
+        </div>
+      </section>
+
+      <!-- end -->
+      <section></section>
+    </main>
+
+    <footer
+      id="footer"
+      class="w-full flex flex-row px-5 py-5 bg-linear-to-r from-dokeh-merah to-dokeh-oren items-center justify-center"
+    >
+      <p class="text-dokeh-putih text-sm">
+        &copy; 2026 D'Okeh. All rights reserved
+      </p>
+    </footer>
+
+    <!-- script -->
+    <script src="main.js">
+      AOS.init();
+    </script>
+  </body>
+</html>
+
+js
+
+const menu_hamburger = document.getElementById("menu-hamburger");
+const menu = document.getElementById("menu");
+
+menu.addEventListener("click", function () {
+  menu_hamburger.classList.toggle("hidden");
+});
+
+menu_hamburger.addEventListener("click", function () {
+  menu_hamburger.classList.toggle("hidden");
+});
+
+// bg-dokeh-biru text-dokeh-putih
+
+const btn_semua = document.getElementById("btn-semua");
+const btn_satuan = document.getElementById("btn-satuan");
+const btn_paket = document.getElementById("btn-paket");
+const menu_semua = document.getElementById("menu-semua");
+const menu_satuan = document.getElementById("menu-satuan");
+const menu_paket = document.getElementById("menu-paket");
+
+btn_semua.addEventListener("click", function () {
+  menu_semua.classList.remove("hidden");
+  menu_satuan.classList.add("hidden");
+  menu_paket.classList.add("hidden");
+
+  btn_semua.classList.add("bg-dokeh-biru");
+  btn_semua.classList.add("text-dokeh-putih");
+
+  btn_satuan.classList.remove("bg-dokeh-biru");
+  btn_satuan.classList.remove("text-dokeh-putih");
+  btn_paket.classList.remove("bg-dokeh-biru");
+  btn_paket.classList.remove("text-dokeh-putih");
+});
+
+btn_satuan.addEventListener("click", function () {
+  menu_satuan.classList.remove("hidden");
+  menu_semua.classList.add("hidden");
+  menu_paket.classList.add("hidden");
+
+  btn_satuan.classList.add("bg-dokeh-biru");
+  btn_satuan.classList.add("text-dokeh-putih");
+
+  btn_semua.classList.remove("bg-dokeh-biru");
+  btn_semua.classList.remove("text-dokeh-putih");
+  btn_paket.classList.remove("bg-dokeh-biru");
+  btn_paket.classList.remove("text-dokeh-putih");
+});
+
+btn_paket.addEventListener("click", function () {
+  menu_paket.classList.remove("hidden");
+  menu_satuan.classList.add("hidden");
+  menu_semua.classList.add("hidden");
+
+  btn_paket.classList.add("bg-dokeh-biru");
+  btn_paket.classList.add("text-dokeh-putih");
+
+  btn_satuan.classList.remove("bg-dokeh-biru");
+  btn_satuan.classList.remove("text-dokeh-putih");
+  btn_semua.classList.remove("bg-dokeh-biru");
+  btn_semua.classList.remove("text-dokeh-putih");
+});
+

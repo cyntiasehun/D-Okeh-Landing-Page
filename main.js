@@ -59,3 +59,94 @@ btn_paket.addEventListener("click", function () {
   btn_semua.classList.remove("bg-dokeh-biru");
   btn_semua.classList.remove("text-dokeh-putih");
 });
+
+const btnKeranjang = document.getElementById("btn-keranjang");
+const panelKeranjang = document.getElementById("panel-keranjang");
+const tutupKeranjang = document.getElementById("tutup-keranjang");
+const listKeranjang = document.getElementById("list-keranjang");
+const totalHargaEl = document.getElementById("total-harga");
+const btnWa = document.getElementById("btn-wa");
+
+let keranjang = [];
+
+// 1. Toggle buka/tutup keranjang
+btnKeranjang.onclick = () => panelKeranjang.classList.toggle("hidden");
+tutupKeranjang.onclick = () => panelKeranjang.classList.add("hidden");
+
+// 2. Tangkap klik semua tombol "+ Tambah"
+document.querySelectorAll("button").forEach((btn) => {
+  if (btn.textContent.trim() === "+ Tambah") {
+    btn.onclick = () => {
+      const card = btn.closest("#card");
+      const nama = card.querySelector("h1").textContent.trim();
+      const harga = parseInt(
+        card.querySelector(".text-dokeh-merah").textContent.replace(/\D/g, ""),
+      );
+
+      const cekMenu = keranjang.find((item) => item.nama === nama);
+      if (cekMenu) {
+        cekMenu.qty++;
+      } else {
+        keranjang.push({ nama, harga, qty: 1 });
+      }
+      updateKeranjang();
+    };
+  }
+});
+
+// 3. Hitung total & tampilkan daftar belanja
+function updateKeranjang() {
+  listKeranjang.innerHTML = "";
+  let total = 0;
+
+  keranjang.forEach((item, index) => {
+    const subtotal = item.harga * item.qty;
+    total += subtotal;
+
+    listKeranjang.innerHTML += `
+      <div class="flex justify-between items-center border-b pb-1">
+        <div>
+          <p class="font-bold text-dokeh-biru">${item.nama}</p>
+          <p class="text-xs text-gray-500">${item.qty}x Rp${item.harga.toLocaleString("id-ID")} = <b>Rp${subtotal.toLocaleString("id-ID")}</b></p>
+        </div>
+        <div class="flex gap-1">
+          <button onclick="ubahJumlah(${index}, -1)" class="px-2 bg-gray-200 rounded font-bold">-</button>
+          <button onclick="ubahJumlah(${index}, 1)" class="px-2 bg-dokeh-kuning rounded font-bold">+</button>
+        </div>
+      </div>
+    `;
+  });
+
+  if (keranjang.length === 0) {
+    listKeranjang.innerHTML = `<p class="text-gray-400">Belum ada pesanan.</p>`;
+  }
+
+  totalHargaEl.textContent = "Rp" + total.toLocaleString("id-ID");
+}
+
+// 4. Fungsi tombol + dan - di dalam keranjang
+function ubahJumlah(index, angka) {
+  keranjang[index].qty += angka;
+  if (keranjang[index].qty <= 0) keranjang.splice(index, 1);
+  updateKeranjang();
+}
+
+// 5. Kirim ke WhatsApp
+btnWa.onclick = () => {
+  if (keranjang.length === 0) return alert("Keranjang masih kosong!");
+
+  let teks = "Halo D'Okeh, saya mau pesan:\n";
+  let total = 0;
+
+  keranjang.forEach((item) => {
+    const subtotal = item.harga * item.qty;
+    total += subtotal;
+    teks += `- ${item.nama} (${item.qty}x) : Rp${subtotal.toLocaleString("id-ID")}\n`;
+  });
+
+  teks += `\nTotal: Rp${total.toLocaleString("id-ID")}`;
+  window.open(
+    `https://wa.me/6285135158185?text=${encodeURIComponent(teks)}`,
+    "_blank",
+  );
+};

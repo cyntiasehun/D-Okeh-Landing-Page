@@ -52,18 +52,49 @@
 
     <!-- main -->
     <main class="flex flex-col w-full h-fit">
-      <a href=""
-        ><img
-          src="./img/keranjang.png"
-          alt="whatsapp"
-          class="fixed z-10 bottom-22.5 right-5 w-15"
-      /></a>
-      <a href=""
-        ><img
-          src="./img/whatsapp.png"
-          alt="whatsapp"
-          class="fixed z-10 bottom-5 right-5 w-15"
-      /></a>
+      <!-- Tombol Keranjang -->
+      <button
+        id="btn-keranjang"
+        class="fixed z-20 bottom-10 right-5 w-14 cursor-pointer"
+      >
+        <img src="./img/keranjang.png" alt="Keranjang" class="w-full" />
+      </button>
+
+      <!-- Panel Keranjang (Toggle) -->
+      <section
+        id="panel-keranjang"
+        class="hidden fixed z-30 bottom-40 right-5 w-80 bg-dokeh-putih border-2 border-dokeh-kuning rounded-2xl shadow-2xl p-4 flex flex-col gap-3"
+      >
+        <div class="flex justify-between items-center border-b pb-2">
+          <h2 class="font-bold text-dokeh-biru">Keranjang</h2>
+          <button
+            id="tutup-keranjang"
+            class="font-bold text-dokeh-merah cursor-pointer"
+          >
+            X
+          </button>
+        </div>
+
+        <!-- Daftar item masuk ke sini -->
+        <div
+          id="list-keranjang"
+          class="flex flex-col gap-2 max-h-60 overflow-y-auto text-sm"
+        >
+          <p class="text-gray-400">Belum ada pesanan.</p>
+        </div>
+
+        <div class="border-t pt-2 flex justify-between font-bold">
+          <span>Total:</span>
+          <span id="total-harga" class="text-dokeh-merah">Rp0</span>
+        </div>
+
+        <button
+          id="btn-wa"
+          class="w-full py-2 bg-dokeh-merah text-dokeh-putih font-bold rounded-xl cursor-pointer"
+        >
+          Pesan via WhatsApp
+        </button>
+      </section>
 
       <!-- header -->
       <section

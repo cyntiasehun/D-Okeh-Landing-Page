@@ -145,7 +145,7 @@ function ubahJumlah(index, angka) {
 // wangsap
 btnWa.onclick = () => {
   if (keranjang.length === 0) {
-    alert("Keranjang masih kosong!");
+    return alert("Keranjang masih kosong!");
   }
 
   let teks = "Halo D'Okeh, saya mau pesan:\n";

@@ -136,7 +136,9 @@ function updateKeranjang() {
 // operator -+
 function ubahJumlah(index, angka) {
   keranjang[index].qty += angka;
-  if (keranjang[index].qty <= 0) keranjang.splice(index, 1);
+  if (keranjang[index].qty <= 0) {
+    keranjang.splice(index, 1);
+  }
   updateKeranjang();
 }
 

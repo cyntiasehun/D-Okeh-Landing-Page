@@ -497,6 +497,12 @@
   .overflow-y-auto {
     overflow-y: auto;
   }
+  .overflow-y-clip {
+    overflow-y: clip;
+  }
+  .overflow-y-scroll {
+    overflow-y: scroll;
+  }
   .rounded {
     border-radius: 0.25rem;
   }
@@ -580,6 +586,9 @@
   }
   .border-gray-300 {
     border-color: var(--color-gray-300);
+  }
+  .border-gray-500 {
+    border-color: var(--color-gray-500);
   }
   .border-b-dokeh-kuning {
     border-bottom-color: var(--color-dokeh-kuning);

@@ -28,7 +28,7 @@
         <button
           class="p-3 pl-5 pr-5 rounded-tl-2xl rounded-bl-2xl rounded-br-2xl scale-90 font-bold bg-dokeh-merah text-dokeh-putih cursor-pointer"
         >
-          Pesan Sekarang
+          <a href="#menu-menu">Pesan Sekarang</a>
         </button>
         <img
           src="./img/menu.png"
@@ -52,7 +52,7 @@
 
     <!-- main -->
     <main class="flex flex-col w-full h-fit">
-      <!-- Tombol Keranjang -->
+      <!-- keranjang -->
       <button
         id="btn-keranjang"
         class="fixed z-20 bottom-10 right-5 w-14 cursor-pointer"
@@ -60,10 +60,10 @@
         <img src="./img/keranjang.png" alt="Keranjang" class="w-full" />
       </button>
 
-      <!-- Panel Keranjang (Toggle) -->
+      <!-- panel keranjang  -->
       <section
         id="panel-keranjang"
-        class="hidden fixed z-30 bottom-40 right-5 w-80 bg-dokeh-putih border-2 border-dokeh-kuning rounded-2xl shadow-2xl p-4 flex flex-col gap-3"
+        class="hidden fixed z-30 bottom-40 right-5 w-80 bg-dokeh-putih border-2 border-dokeh-kuning rounded-2xl shadow-2xl p-5 flex flex-col gap-5"
       >
         <div class="flex justify-between items-center border-b pb-2">
           <h2 class="font-bold text-dokeh-biru">Keranjang</h2>
@@ -75,7 +75,7 @@
           </button>
         </div>
 
-        <!-- Daftar item masuk ke sini -->
+        <!-- list item menu -->
         <div
           id="list-keranjang"
           class="flex flex-col gap-2 max-h-60 overflow-y-auto text-sm"
@@ -122,12 +122,15 @@
             <button
               class="p-2.5 pl-5 pr-5 rounded-3xl bg-dokeh-kuning font-semibold cursor-pointer"
             >
-              Lihat Menu
+              <a href="#menu-menu">Lihat Menu</a>
             </button>
             <button
               class="border-2 p-2.5 pl-5 pr-5 rounded-3xl text-dokeh-putih font-semibold cursor-pointer hover:bg-dokeh-putih duration-300 hover:text-dokeh-merah"
             >
-              Chat Via WhatsApp
+              <a
+                href="https://gofood.co.id/tasikmalaya/restaurant/d-okeh-origianal-geprek-8590821b-6e15-4064-a35b-70dc56754340"
+                >Via GoFood</a
+              >
             </button>
           </section>
         </section>
